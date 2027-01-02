@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "post_id": "224540770107",
+  "source_url": "https://m.blog.naver.com/CommentList.naver?blogId=abydost&logNo=224540770107",
+  "public_only": true,
+  "complete_snapshot": true,
+  "source_reported_count": 1,
+  "last_changed_at": "2027-01-02T21:34:44+09:00",
+  "comments_hash": "fba415d92083cb308d2513c9f0a533650267caa9a0a9277446fa6d6d8f9d40fd",
+  "active_count": 1,
+  "reply_count": 0,
+  "archived_count": 1,
+  "comments": [
+    {
+      "comment_id": "915047693758234768",
+      "parent_comment_id": "915047693758234768",
+      "reply_level": 1,
+      "order": 0,
+      "author_name": "생활의기준",
+      "author_profile_url": "https://blog.naver.com/nkim2015",
+      "created_at": "2027-01-02T20:29:35+0900",
+      "content": "이틀 연속 저녁 떡국이면 진짜 좋아하시는 거 맞네요ㅎㅎ 생활비 50 제한은 저한텐 제일 어려운 숙제예요",
+      "likes": 0,
+      "antipathy": 0,
+      "reply_count": 0,
+      "links": [],
+      "media_source_urls": [],
+      "media_files": [],
+      "sticker_id": "",
+      "secret": false,
+      "source_status": "active",
+      "first_seen_at": "2027-01-02T21:34:44+09:00",
+      "last_seen_at": "2027-01-02T21:34:44+09:00"
+    }
+  ]
+}
